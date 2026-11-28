@@ -30,8 +30,8 @@ export const resumeData = {
       institution: "Sri Chaitanya Junior College, Rajamundry",
       degree: "Higher Secondary Education (MPC)",
       duration: "2021 - 2023",
-      gradeType: "CGPA",
-      grade: "9.0",
+      gradeType: "Marks",
+      grade: "90.3%",
       icon: "book-open",
       highlights: ["Mathematics, Physics, Chemistry stream"]
     },
@@ -39,8 +39,8 @@ export const resumeData = {
       institution: "Sasi E.M High School, Velivennu",
       degree: "Secondary School Certificate (SSC)",
       duration: "2020 - 2021",
-      gradeType: "CGPA",
-      grade: "9.9",
+      gradeType: "Marks",
+      grade: "99.5%",
       icon: "school",
       highlights: ["Outstanding Academic record"]
     }
@@ -83,6 +83,26 @@ export const resumeData = {
     ]
   },
   projects: [
+    {
+      id: "issue-triage",
+      title: "IssueTriage AI",
+      category: "AI/ML",
+      technologies: ["Python", "Scikit-learn", "Streamlit", "GitHub API"],
+      description: "Predicts the priority of GitHub issues and explains its predictions in an interactive dashboard.",
+      image: "/projects/issue-triage-ai.png",
+      imageAlt: "Illustration of GitHub issues being assigned a priority",
+      live: "https://issuetriage-ai-tnuwcvk6gjgsmi8uam28rt.streamlit.app/"
+    },
+    {
+      id: "desk-integrity",
+      title: "Desk Object Integrity Monitoring",
+      category: "AI/ML",
+      technologies: ["YOLO", "Spatial heatmaps", "Streamlit"],
+      description: "Uses YOLO object detection and spatial heatmaps to monitor objects on a desk.",
+      image: "/projects/desk-object-integrity.png",
+      imageAlt: "Desk objects marked with detection boxes alongside a heatmap",
+      live: "https://desk-object-integrity-monitoring-mtncrrt59cmzeyybh7vvej.streamlit.app/"
+    },
     {
       id: "wild-animal-detection",
       title: "Wild Animal Detection System",

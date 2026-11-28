@@ -19,10 +19,22 @@ If you are developing a production application, we recommend using TypeScript wi
 
 This project now uses the exact resume file stored at `public/resume.pdf`.
  
- You can keep that file as the canonical resume and access it directly in the browser at:
- 
- ```text
- http://localhost:5174/resume.pdf
- ```
- 
- The page download button uses this file as the resume source.
+ The résumé download uses the PDF under the Vite base path.
+
+## Contact form
+
+Edit `personalInfo.email` and `personalInfo.phone` in `src/data/resumeData.js`
+to change the website's public contact details. To route form messages to a new
+address, also update the EmailJS template's **To Email** field. The résumé PDF
+has its own contact details and can be replaced at `public/resume.pdf`.
+
+Set the three public EmailJS values listed in `.env.example`. The template uses
+`name`, `email`, `title`, and `message`. Use the visitor's email for Reply-To.
+
+If EmailJS reports `Gmail_API: Invalid grant`, open the EmailJS dashboard, go to
+Email Services, and reconnect the Gmail account used by the configured service.
+Confirm delivery with the dashboard's test email and a portfolio form submission.
+If the service ID changes, update `VITE_EMAILJS_SERVICE_ID` and rebuild the site.
+Visitors can use **Open in email app** to open a prefilled draft at any time.
+An authorization failure retains the draft and switches the form to that action
+for the rest of the page visit.
