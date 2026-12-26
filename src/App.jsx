@@ -46,6 +46,7 @@ export default function App() {
             {menuOpen ? <X /> : <Menu />}
           </button>
           <div className={menuOpen ? 'nav-links is-open' : 'nav-links'} id="site-links">
+            <a className="github-top-link" href={personalInfo.github} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>GitHub <ArrowUpRight size={15} /></a>
             {navigation.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
             <a className="button outline" href={resumeUrl} download="G_Raajidha_Resume.pdf">Résumé <Download size={15} /></a>
           </div>

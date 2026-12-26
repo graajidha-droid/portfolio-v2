@@ -84,6 +84,18 @@ export const resumeData = {
   },
   projects: [
     {
+      id: "leadflow-ai",
+      title: "LeadFlow AI — LLM-Powered Lead Qualification System",
+      category: "AI/ML",
+      technologies: ["Python", "LLM", "Prompt Engineering", "Streamlit", "Lead Scoring", "Data Analysis"],
+      description: "An intelligent lead qualification dashboard that analyzes incoming leads, assigns qualification scores, and routes them for action.",
+      image: "/projects/leadflow-ai.png",
+      imageAlt: "LeadFlow AI intelligent lead qualification dashboard",
+      live: "https://leadflow-ai-demo.streamlit.app/",
+      access: "Demo password",
+      password: "LeadFlow@Demo2026#K7x9Q2m4!"
+    },
+    {
       id: "issue-triage",
       title: "IssueTriage AI",
       category: "AI/ML",

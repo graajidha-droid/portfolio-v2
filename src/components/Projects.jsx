@@ -34,6 +34,7 @@ export default function Projects() {
                     {project.github && <a className="button outline" href={project.github} target="_blank" rel="noreferrer" aria-label={`Source code for ${project.title} (opens in a new tab)`}>Source code <ArrowUpRight size={16} /></a>}
                   </div>
                   {project.features && <details><summary>Project details</summary><p>{project.contribution}</p><ul>{project.features.map(feature => <li key={feature}>{feature}</li>)}</ul></details>}
+                  {project.access && <details className="project-access"><summary>Demo access</summary><p>{project.access}</p><code>{project.password}</code></details>}
                 </div>
               </article>
             );

@@ -34,6 +34,8 @@ h3 { line-height: 1.25; }
 .brand span { display: grid; place-items: center; width: 2.25rem; aspect-ratio: 1; border-radius: 50%; background: var(--green); color: white; font-family: var(--serif); }
 .nav-links { gap: clamp(1rem, 3vw, 2.2rem); font-size: .9rem; font-weight: 700; }
 .nav-links > a:hover, .site-footer a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.github-top-link { display: inline-flex; align-items: center; gap: .35rem; padding: .55rem .8rem; border-radius: 999px; color: white; background: var(--green); }
+.github-top-link:hover { background: #235b4b; text-decoration: none !important; }
 .menu-toggle { display: none; }
 .button { display: inline-flex; gap: .6rem; align-items: center; justify-content: center; padding: .7rem 1rem; min-height: 44px; border: 1px solid transparent; border-radius: 7px; font-weight: 700; font-size: .89rem; }
 .primary { color: white; background: var(--green); }
@@ -89,6 +91,7 @@ summary { font-weight: 700; }
 .background article { border-left: 2px solid var(--line); padding-left: 1rem; margin-bottom: 1.5rem; }
 .background article h3 { margin: .25rem 0; }
 .credentials small { display: block; color: var(--muted); }
+.project-access code { display: inline-block; padding: .45rem .6rem; border-radius: 5px; background: #e3ece2; font-family: 'Courier New', monospace; overflow-wrap: anywhere; }
 .credentials li + li { margin-top: .5rem; }
 .credentials a:hover { text-decoration: underline; }
 .credentials svg, .site-footer svg { display: inline; vertical-align: middle; }
